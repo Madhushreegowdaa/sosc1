@@ -14,9 +14,9 @@ A modern, interactive typing speed game built with vanilla JavaScript, HTML, and
 
 ## 🚀 Live Demo
 
-[View Live Demo](https://type-gaming.vercel.app)
+[View Live Demo](https://type-gaming-gxt6m0zbe-ananya-lss-projects.vercel.app)
 
-> Check your Vercel dashboard for the exact deployment URL
+✨ **Play the game live!**
 
 ## 📸 Screenshots
 
