@@ -34,7 +34,7 @@ A modern, interactive typing speed game built with vanilla JavaScript, HTML, and
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/anan246/sosc.git
+git clone https://github.com/anan246/sosc1.git
 ```
 
 2. Navigate to the project directory:
@@ -122,7 +122,7 @@ This project is open source and available under the [MIT License](LICENSE).
 **anan246**
 
 - GitHub: [@anan246](https://github.com/anan246)
-- Repository: [sosc](https://github.com/anan246/sosc)
+- Repository: [sosc1](https://github.com/anan246/sosc1)
 
 ## 🌟 Show your support
 
